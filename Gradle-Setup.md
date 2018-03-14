@@ -36,6 +36,14 @@ build.dependsOn shadowJar
 ```
 
 Replace [PACKAGE] with a package to your application/plugin so that IDB is relocated to it.
+## JDBC Driver
+
+You also need to make sure your respective JDBC driver (MySQL, etc) is shaded/available
+
+For the utility .mysql() method on the options builder, the standard MySQL driver is expected:
+`mysql:mysql-connector-java:5.1.33` which uses the class `com.mysql.jdbc.jdbc2.optional.MysqlDataSource`
+
+Bukkit Minecraft Servers: This is already included for you, you do not need to add it.
 
 ## Bukkit Minecraft Servers
 If using Bukkit, A bukkit specific setup class is provided where you can pass your plugin and mysql information and get some defaults pre setup.
