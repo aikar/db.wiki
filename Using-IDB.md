@@ -34,3 +34,8 @@ If you prefer a dependency injection approach, simply pass your Database instanc
 
 
 See [IDB API](IDB-API) for API Documentation
+
+### Closing
+When your app is shutting down, it is important that you call `database.close()` or `DB.close()`, to shut down the asynchronous thread pools and flush them to finish.
+
+It is recommended you close your pool AFTER everything that might enqueue queries as part of your shut down process has finished shutting down.
