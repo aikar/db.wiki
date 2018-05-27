@@ -29,7 +29,7 @@ dependencies {
 }
 
 shadowJar {
-   relocate 'co.aikar.commands', '[PACKAGE].idb'
+   relocate 'co.aikar.idb', '[PACKAGE].idb'
 }
 
 build.dependsOn shadowJar
